@@ -1,0 +1,10 @@
+{
+  "name": "tunnel-process-prototype-blue",
+  "version": "2.0.0",
+  "private": true,
+  "description": "隧道工序写实分系统一期蓝色企业版高保真原型",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node build.js"
+  }
+}
